@@ -25,4 +25,21 @@
 - Pemahaman saya: loop membaca pin 2; jika HIGH maka keluaran pin 13 HIGH,
   jika tidak maka pin 13 LOW/mati. Jadi kalau sensor mengirim LOW, LED mati.
 
+## Tanda baca kode
+
+- `( )` kurung biasa = tempat isi perintah, contohnya
+  `digitalWrite(13, HIGH)`.
+- `{ }` kurung kurawal = ruangan kelompok perintah, contohnya ruangan
+  `loop() { ... }`.
+- `;` titik koma = akhir satu perintah.
+- `==` = bertanya “sama nggak?”, contohnya
+  `if (digitalRead(2) == HIGH) {`.
+- `=` tunggal = mengisi kotak variabel, contohnya
+  `int bacaan = digitalRead(2);`.
+- Huruf besar-kecil penting: **pinMode**, **digitalRead**, **digitalWrite**,
+  **HIGH**, **LOW**, dan **if** semua kecil.
+- **pinMode** menentukan arah pin dulu di setup, baru **digitalWrite**
+  menjalankan perintahnya di loop. LED tetap butuh
+  `pinMode(8, OUTPUT);` sebelum `digitalWrite(8, HIGH);`.
+
 Terakhir dipelajari: 2026-12-18. Review berikutnya: 2026-12-19.

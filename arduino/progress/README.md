@@ -15,6 +15,11 @@
 - Penjelasan dengan kata sendiri juga benar: loop membaca pin 2; kalau HIGH
   maka pin 13 HIGH, kalau tidak maka pin 13 LOW/mati.
 - Bagian yang masih perlu diulang: **HIGH** dan **LOW**.
+- Lanjut latihan menulis kode tombol dan LED. Sempat bingung tanda baca
+  kode `()`, `{}`, `;`, `==`, variabel `bacaan`, beda **digitalRead** dan
+  **digitalWrite**, dan kenapa LED tetap butuh `pinMode(8, OUTPUT)` sebelum
+  `digitalWrite`. Setelah dikoreksi pelan-pelan, berhasil menulis sendiri
+  baris `if (digitalRead(2) == HIGH) {` dengan benar.
 - Review berikutnya: **2026-12-19**.
 
 ## Cara mencatat
