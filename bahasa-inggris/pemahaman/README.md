@@ -22,4 +22,12 @@
 - Contoh yang sudah bisa: **This is a camera.** = Ini sebuah kamera.
   **That is my laptop.** = Itu laptop saya.
 
+## I want to dan I need
+
+- **want** artinya mau/ingin. **need** artinya butuh.
+- Kalau setelahnya kegiatan, pakai **to** sebagai jembatan:
+  **I want to learn PCB.** = Saya mau belajar PCB.
+- Kalau setelahnya benda, tidak pakai **to**:
+  **I need a camera.** = Saya butuh sebuah kamera.
+
 Terakhir dipelajari: 2026-12-17. Review berikutnya: 2026-12-18.

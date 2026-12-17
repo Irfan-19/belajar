@@ -18,6 +18,13 @@
 - Contoh: **This is a camera.** = Ini sebuah kamera. **That is my laptop.**
   = Itu laptop saya.
 - Dua cek pemahaman dijawab benar. Modul 2 selesai malam ini.
+- Materi berikutnya: **I want to + kegiatan** dan **I need + benda**.
+- Contoh: **I want to learn PCB.** = Saya mau belajar PCB. **I need a
+  camera.** = Saya butuh sebuah kamera.
+- Sempat bertanya fungsi **to**; dijelaskan sebagai jembatan antara **want**
+  dan kegiatan. **want + benda** tidak memakai **to**.
+- Semua cek dijawab benar, termasuk dua kalimat buatan sendiri. Modul 3
+  selesai malam ini.
 - Review berikutnya: **2026-12-18** (pengingat belajar jam 19.00).
 
 ## Cara mencatat
