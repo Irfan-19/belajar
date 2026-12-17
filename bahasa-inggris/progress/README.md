@@ -25,6 +25,11 @@
   dan kegiatan. **want + benda** tidak memakai **to**.
 - Semua cek dijawab benar, termasuk dua kalimat buatan sendiri. Modul 3
   selesai malam ini.
+- Materi berikutnya: bertanya nama dan kabar.
+- Contoh: **What is your name?** → **My name is Irfan.**
+  **How are you?** → **I am fine.**
+- Modul 4 selesai malam ini. Total 4 modul Bahasa Inggris selesai pada sesi
+  pertama, semua cek dijawab benar.
 - Review berikutnya: **2026-12-18** (pengingat belajar jam 19.00).
 
 ## Cara mencatat

@@ -30,4 +30,11 @@
 - Kalau setelahnya benda, tidak pakai **to**:
   **I need a camera.** = Saya butuh sebuah kamera.
 
+## Bertanya nama dan kabar
+
+- **What is your name?** = Siapa nama kamu?
+  Jawabnya: **My name is Irfan.** = Nama saya Irfan.
+- **How are you?** = Apa kabar?
+  Jawabnya: **I am fine.** = Saya baik.
+
 Terakhir dipelajari: 2026-12-17. Review berikutnya: 2026-12-18.
