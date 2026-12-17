@@ -30,6 +30,13 @@
   **How are you?** → **I am fine.**
 - Modul 4 selesai malam ini. Total 4 modul Bahasa Inggris selesai pada sesi
   pertama, semua cek dijawab benar.
+- Setelah itu dilakukan cek kemampuan adaptif pakai pertanyaan Bahasa
+  Inggris. Hasilnya: pemula menuju dasar (A1 ke awal A2). Pola dasar dan
+  kosakata teknis pekerjaan sudah ada; batasnya sekarang di past tense
+  (**did**), struktur kalimat panjang dengan **is**, bentuk kata kerja, dan
+  urutan kata.
+- Rencana berikutnya disesuaikan: kalimat pekerjaan sehari-hari, past tense
+  sederhana, lalu menjelaskan proyek skripsi.
 - Review berikutnya: **2026-12-18** (pengingat belajar jam 19.00).
 
 ## Cara mencatat

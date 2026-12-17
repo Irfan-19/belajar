@@ -37,4 +37,15 @@
 - **How are you?** = Apa kabar?
   Jawabnya: **I am fine.** = Saya baik.
 
+## Kalimat pekerjaan saya
+
+- **My main job is to input OEE data manually for one plant.**
+  = Pekerjaan utama saya adalah memasukkan data OEE secara manual untuk
+  satu plant.
+- **My side job is to assemble IoT boxes for digital OEE monitoring.**
+  = Pekerjaan sampingan saya adalah merakit box IoT untuk monitoring OEE
+  digital.
+- **main** = utama. **side job** = pekerjaan sampingan.
+- **manually** = secara manual. **assemble** = merakit.
+
 Terakhir dipelajari: 2026-12-17. Review berikutnya: 2026-12-18.
