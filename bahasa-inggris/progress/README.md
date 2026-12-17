@@ -13,6 +13,11 @@
 - Cek pemahaman: **You are learning English** → “Kamu sedang belajar Bahasa
   Inggris”. Benar.
 - Modul 1 (**I am** dan **You are**) selesai malam ini.
+- Materi berikutnya: **This is** (ini, benda dekat) dan **That is** (itu,
+  benda jauh).
+- Contoh: **This is a camera.** = Ini sebuah kamera. **That is my laptop.**
+  = Itu laptop saya.
+- Dua cek pemahaman dijawab benar. Modul 2 selesai malam ini.
 - Review berikutnya: **2026-12-18** (pengingat belajar jam 19.00).
 
 ## Cara mencatat
