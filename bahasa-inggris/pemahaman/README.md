@@ -1,12 +1,11 @@
 # Pemahaman Saya — Bahasa Inggris
 
-Belum ada catatan pemahaman untuk topik ini.
+## I am
 
-## Cara mencatat
+- **I** artinya saya, dan pasangan wajibnya adalah **am**.
+- Jadi selalu **I am**, bukan *I is*.
+- Contoh yang sudah bisa: **I am tired.** = Saya capek.
+- Contoh lain: **I am learning English.** = Saya sedang belajar Bahasa
+  Inggris.
 
-Setelah belajar satu konsep, tulis di sini:
-
-- Pemahaman saya dengan kata-kata sendiri
-- Contoh yang paling membantu
-- Bagian yang masih membingungkan
-- Pertanyaan untuk sesi berikutnya
+Terakhir dipelajari: 2026-12-17. Review berikutnya: 2026-12-18.
