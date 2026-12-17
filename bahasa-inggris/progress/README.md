@@ -7,6 +7,12 @@
   sedang belajar Bahasa Inggris.
 - Cek pemahaman: “Saya capek” → **I am tired**. Benar.
 - Hasil: 1/1.
+- Materi kedua: **You are** — pasangan wajib untuk **You** (kamu).
+- Contoh: **You are tired.** = Kamu capek. **You are learning English.** =
+  Kamu sedang belajar Bahasa Inggris.
+- Cek pemahaman: **You are learning English** → “Kamu sedang belajar Bahasa
+  Inggris”. Benar.
+- Modul 1 (**I am** dan **You are**) selesai malam ini.
 - Review berikutnya: **2026-12-18** (pengingat belajar jam 19.00).
 
 ## Cara mencatat

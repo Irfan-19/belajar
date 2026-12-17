@@ -8,4 +8,11 @@
 - Contoh lain: **I am learning English.** = Saya sedang belajar Bahasa
   Inggris.
 
+## You are
+
+- **You** artinya kamu, dan pasangan wajibnya adalah **are**.
+- Jadi selalu **You are**.
+- Contoh yang sudah bisa: **You are learning English.** = Kamu sedang
+  belajar Bahasa Inggris.
+
 Terakhir dipelajari: 2026-12-17. Review berikutnya: 2026-12-18.
